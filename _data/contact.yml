@@ -1,0 +1,25 @@
+# The contact options. Icons are from Font Awesome (https://fontawesome.com/icons).
+
+- type: github
+  icon: "fab fa-github"
+
+- type: email
+  icon: "fas fa-envelope"
+  noblank: true # open link in current tab
+
+- type: rss
+  icon: "fas fa-rss"
+  noblank: true
+# Uncomment and complete the following to add more contact options:
+#
+# - type: twitter
+#   icon: "fa-brands fa-x-twitter"
+#
+# - type: linkedin
+#   icon: "fab fa-linkedin"
+#   url: "https://www.linkedin.com/in/username/"
+#
+# - type: mastodon
+#   icon: "fab fa-mastodon"
+#   url: "https://mastodon.social/@username"
+#   attributes: rel="me"
